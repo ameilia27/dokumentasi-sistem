@@ -1,10 +1,10 @@
-Dokumentasi Sistem Informasi Data Organisasi Mahasiswa (SATUASA)
+# Dokumentasi Sistem Informasi Data Organisasi Mahasiswa (SATUASA)
 
 Repository ini berisi dokumentasi teknis pengembangan Sistem Informasi Data Organisasi Mahasiswa (SATUASA), yaitu sistem berbasis web yang dikembangkan untuk mendukung pengelolaan informasi dan data organisasi mahasiswa secara terstruktur dan terpusat.
 
 Dokumentasi ini dibuat menggunakan Docusaurus sebagai pusat informasi mengenai perancangan, implementasi, pengelolaan database, pengujian, dan pengembangan sistem.
 
-Daftar Dokumentasi
+## Daftar Dokumentasi
 
 Dokumentasi SATUASA mencakup beberapa bagian berikut:
 
@@ -16,7 +16,7 @@ Dokumentasi SATUASA mencakup beberapa bagian berikut:
 6. Testing – Dokumentasi proses dan hasil pengujian sistem.
 7. DevOps – Dokumentasi pengelolaan repository, branching, Git workflow, dan dokumentasi teknis.
 
-Teknologi yang Digunakan
+## Teknologi yang Digunakan
 
 * Docusaurus
 * React.js
@@ -26,28 +26,28 @@ Teknologi yang Digunakan
 * Git dan GitHub
 * Visual Studio Code
 
-Menjalankan Dokumentasi Secara Lokal
+## Menjalankan Dokumentasi Secara Lokal
 
-Pastikan Node.js sudah terinstal, kemudian jalankan perintah berikut:
+* Pastikan Node.js sudah terinstal, kemudian jalankan perintah berikut:
 
 npm install
 npm start
 
-Dokumentasi dapat diakses melalui:
+* Dokumentasi dapat diakses melalui:
 
 http://localhost:3000
 
-Membuat Production Build
+## Membuat Production Build
 
-Untuk membuat versi production, jalankan:
+* Untuk membuat versi production, jalankan:
 
 npm run build
 
-Untuk menjalankan hasil build secara lokal:
+* Untuk menjalankan hasil build secara lokal:
 
 npm run serve
 
-Struktur Repository
+## Struktur Repository
 
 dokumentasi-sistem/
 ├── docs/
@@ -66,10 +66,9 @@ dokumentasi-sistem/
 ├── package.json
 └── README.md
 
-Tujuan Dokumentasi
+## Tujuan Dokumentasi
 
 Dokumentasi ini disusun sebagai panduan teknis bagi tim pengembang dalam memahami struktur, teknologi, proses pengembangan, dan pengelolaan Sistem Informasi Data Organisasi Mahasiswa (SATUASA).
 
-⸻
 
-SATUASA – Sistem Informasi Data Organisasi Mahasiswa
+# SATUASA – Sistem Informasi Data Organisasi Mahasiswa
