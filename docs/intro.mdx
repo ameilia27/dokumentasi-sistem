@@ -1,46 +1,214 @@
-⸻
-
+---
 sidebar_position: 1
 title: Pengenalan Sistem
+---
 
-Sistem Informasi Data Organisasi Mahasiswa
+# Pengenalan Sistem SATUASA
 
-1. Tentang Proyek
+## 1. Gambaran Umum Sistem
 
-Sistem Informasi Data Organisasi Mahasiswa merupakan aplikasi berbasis web yang dirancang untuk membantu pengelolaan data organisasi mahasiswa secara terstruktur dan terkomputerisasi.
+SATUASA (Sistem Informasi Data Organisasi Mahasiswa) merupakan aplikasi berbasis web yang dikembangkan untuk membantu pengelolaan dan penyampaian informasi organisasi mahasiswa secara terpusat, terstruktur, dan terintegrasi.
 
-Dokumentasi ini berisi informasi mengenai proyek, teknologi yang digunakan, serta panduan pengembangan sistem.
+Sistem ini menyediakan dua bagian utama, yaitu website publik dan dashboard administrator. Website publik digunakan oleh masyarakat umum dan mahasiswa untuk memperoleh informasi mengenai organisasi, kegiatan, anggota, serta kontak resmi. Sementara itu, dashboard administrator digunakan oleh pengelola organisasi untuk mengelola dan memperbarui informasi yang ditampilkan pada website.
 
-2. Tujuan Proyek
+Melalui sistem ini, proses penyampaian informasi dan pengelolaan data organisasi diharapkan menjadi lebih efektif, mudah diakses, dan konsisten.
 
-Tujuan pengembangan sistem ini adalah:
+## 2. Latar Belakang Pengembangan
 
-* Mempermudah pengelolaan data organisasi mahasiswa.
-* Membantu pengelolaan informasi organisasi secara terstruktur.
-* Memudahkan pengguna dalam mengakses informasi organisasi mahasiswa.
-* Mendukung pengembangan sistem yang lebih efektif dan efisien.
+Informasi mengenai organisasi mahasiswa, seperti profil organisasi, data anggota, kegiatan, dan kontak, dapat tersebar di berbagai media sehingga pengelolaannya menjadi kurang terpusat.
 
-3. Teknologi yang Digunakan
+Kondisi tersebut dapat menyebabkan beberapa permasalahan, antara lain:
 
-Teknologi	Kegunaan
-React	Membangun antarmuka pengguna (frontend).
-Express.js	Menangani backend dan API aplikasi.
-PostgreSQL	Menyimpan dan mengelola data sistem.
-Visual Studio Code	Editor kode untuk pengembangan aplikasi.
-GitHub	Menyimpan kode sumber dan mendukung kolaborasi tim.
-Docusaurus	Membuat dokumentasi proyek.
+1. Pengunjung mengalami kesulitan dalam memperoleh informasi organisasi yang lengkap dan terbaru.
+2. Pencarian informasi anggota belum tentu dapat dilakukan secara praktis.
+3. Informasi kegiatan berpotensi tidak seragam atau terlambat diperbarui.
+4. Pengelola membutuhkan proses administrasi yang lebih praktis untuk memperbarui konten organisasi.
+5. Pembaruan informasi secara manual dapat menimbulkan pekerjaan berulang.
 
-4. Ruang Lingkup Dokumentasi
+Oleh karena itu, dikembangkan SATUASA sebagai sistem informasi berbasis web yang mengintegrasikan penyampaian informasi publik dan pengelolaan data organisasi melalui satu platform.
 
-Dokumentasi proyek ini mencakup:
+## 3. Tujuan Pengembangan Sistem
 
-* Pengenalan sistem.
-* Persiapan lingkungan pengembangan.
-* Panduan instalasi dan konfigurasi.
-* Dokumentasi frontend dan backend.
-* Dokumentasi basis data.
-* Panduan penggunaan sistem.
+Pengembangan SATUASA memiliki beberapa tujuan utama, yaitu:
 
-5. Status Pengembangan
+1. Memusatkan informasi profil, kegiatan, anggota, dan kontak organisasi dalam satu website.
+2. Memudahkan masyarakat umum dan mahasiswa dalam mengakses informasi organisasi tanpa harus membuat akun.
+3. Menyediakan fitur pencarian anggota berdasarkan nama.
+4. Menyediakan informasi detail mengenai profil anggota dan kegiatan organisasi.
+5. Memudahkan administrator dalam melakukan pengelolaan data anggota dan kegiatan.
+6. Memungkinkan administrator memperbarui profil organisasi, visi dan misi, sejarah, struktur pengurus, serta informasi kontak.
+7. Menjaga konsistensi informasi dan identitas visual organisasi.
 
-Proyek ini sedang dalam tahap pengembangan. Detail fitur dan konfigurasi akan diperbarui sesuai implementasi sistem.
+## 4. Target Pengguna Sistem
+
+SATUASA dirancang untuk memenuhi kebutuhan beberapa kelompok pengguna berikut.
+
+### 4.1 Pengunjung Publik / Mahasiswa
+
+Pengunjung publik merupakan pengguna yang mengakses website untuk memperoleh informasi organisasi tanpa perlu melakukan proses login.
+
+Kebutuhannya meliputi:
+
+* Melihat halaman beranda dan profil organisasi.
+* Melihat daftar serta detail kegiatan.
+* Melihat daftar anggota organisasi.
+* Mencari anggota berdasarkan nama.
+* Melihat detail profil anggota.
+* Mengakses informasi kontak resmi organisasi.
+
+### 4.2 Administrator
+
+Administrator merupakan pengguna yang memiliki akses untuk masuk ke dashboard pengelolaan sistem.
+
+Kebutuhannya meliputi:
+
+* Melakukan login dan logout.
+* Melihat ringkasan informasi melalui dashboard.
+* Mengelola data anggota.
+* Mengelola data kegiatan.
+* Memperbarui informasi organisasi.
+* Mengelola struktur pengurus dan kontak resmi.
+* Mengelola informasi akun administrator.
+
+## 5. Ruang Lingkup Sistem
+
+Ruang lingkup pengembangan SATUASA dibagi menjadi dua bagian.
+
+### 5.1 Fitur yang Termasuk dalam Sistem
+
+* Website publik yang terdiri dari halaman Beranda, Tentang, Kegiatan, Anggota, Detail Profil, dan Kontak.
+* Autentikasi khusus administrator.
+* Dashboard administrator.
+* Pengelolaan data anggota dengan operasi tambah, lihat, ubah, dan hapus.
+* Pencarian anggota berdasarkan nama.
+* Pengelolaan data kegiatan.
+* Pengelolaan profil organisasi, visi dan misi, sejarah, serta struktur pengurus.
+* Pengelolaan kontak resmi organisasi.
+
+### 5.2 Fitur di Luar Ruang Lingkup
+
+Beberapa fitur tidak termasuk dalam ruang lingkup pengembangan awal SATUASA, yaitu:
+
+* Registrasi dan login khusus anggota.
+* Dashboard anggota.
+* Pendaftaran kegiatan secara daring.
+* Pengelolaan peserta dan absensi kegiatan.
+* Sistem pembayaran.
+* Live chat.
+* Rekomendasi berbasis kecerdasan buatan.
+* Aplikasi mobile native.
+* Pengelolaan multi-role yang kompleks.
+
+## 6. Fitur Utama Sistem
+
+Secara umum, SATUASA memiliki fitur utama sebagai berikut.
+
+Fitur	Deskripsi
+Website Publik	Menampilkan informasi organisasi kepada pengunjung.
+Autentikasi Admin	Menyediakan proses login, logout, dan proteksi akses administrator.
+Dashboard Admin	Menampilkan ringkasan data dan akses pengelolaan sistem.
+Kelola Anggota	Mengelola data anggota, foto, jabatan, divisi, dan status.
+Pencarian Anggota	Memudahkan pencarian anggota berdasarkan nama.
+Detail Profil	Menampilkan informasi detail anggota yang layak dipublikasikan.
+Kelola Kegiatan	Mengelola informasi kegiatan, tanggal, lokasi, foto, dan deskripsi.
+Kelola Organisasi	Mengelola profil, sejarah, visi, misi, dan struktur pengurus.
+Kelola Kontak	Mengelola alamat dan kanal komunikasi resmi organisasi.
+Pengaturan Admin	Mengelola informasi akun dan kata sandi administrator.
+
+## 7. Teknologi yang Digunakan
+
+Pengembangan SATUASA menggunakan beberapa teknologi yang saling terintegrasi.
+
+Komponen	Teknologi	Kegunaan
+UI/UX	Figma / referensi desain	Perancangan tampilan dan pengalaman pengguna.
+Frontend	React	Membangun antarmuka website publik dan dashboard admin.
+Backend	Node.js dan Express.js	Mengelola API, autentikasi, validasi, dan proses bisnis.
+Database	PostgreSQL	Menyimpan data administrator dan informasi organisasi.
+API	REST API (JSON)	Menghubungkan frontend dengan backend.
+Version Control	Git dan GitHub	Mengelola versi kode dan kolaborasi pengembangan.
+Code Editor	Visual Studio Code	Menulis dan mengelola kode program.
+API Testing	Postman	Membantu pengujian endpoint API.
+Dokumentasi	Docusaurus	Menyediakan dokumentasi teknis pengembangan sistem.
+
+## 8. Gambaran Arsitektur Sistem
+
+SATUASA menggunakan arsitektur aplikasi berbasis web yang terdiri dari tiga komponen utama, yaitu frontend, backend, dan database.
+
+### 8.1 Frontend
+
+Frontend dikembangkan menggunakan React dan bertanggung jawab dalam menampilkan antarmuka kepada pengguna. Komponen ini menangani tampilan website publik, dashboard administrator, navigasi, formulir, tabel, serta interaksi pengguna.
+
+### 8.2 Backend
+
+Backend dikembangkan menggunakan Node.js dan Express.js. Backend berfungsi memproses permintaan dari frontend, menjalankan logika bisnis, melakukan validasi data, mengelola autentikasi administrator, serta menyediakan REST API.
+
+### 8.3 Database
+
+Database menggunakan PostgreSQL untuk menyimpan data yang dibutuhkan oleh sistem, seperti data administrator, anggota, kegiatan, profil organisasi, dan informasi kontak.
+
+Secara sederhana, hubungan antarkomponen dapat digambarkan sebagai berikut:
+
+Pengguna → Frontend React → Backend Express.js → Database PostgreSQL
+
+Hasil pemrosesan data kemudian dikirim kembali melalui backend untuk ditampilkan pada antarmuka frontend.
+
+## 9. Alur Kerja Sistem
+
+Alur kerja SATUASA dibedakan berdasarkan jenis pengguna.
+
+### 9.1 Alur Pengunjung Publik
+
+1. Pengunjung membuka website SATUASA.
+2. Sistem menampilkan halaman beranda.
+3. Pengunjung memilih menu informasi yang dibutuhkan.
+4. Pengunjung dapat melihat profil organisasi, kegiatan, anggota, atau kontak.
+5. Jika memilih menu anggota, pengunjung dapat melakukan pencarian berdasarkan nama.
+6. Sistem menampilkan informasi yang sesuai dengan permintaan pengunjung.
+
+### 9.2 Alur Administrator
+
+1. Administrator membuka halaman login.
+2. Administrator memasukkan informasi akun.
+3. Sistem melakukan proses autentikasi.
+4. Jika berhasil, administrator diarahkan ke dashboard.
+5. Administrator memilih menu pengelolaan data.
+6. Administrator dapat menambah, melihat, mengubah, atau menghapus data sesuai fitur yang tersedia.
+7. Perubahan data disimpan melalui backend ke database.
+8. Informasi yang diperbarui dapat ditampilkan kembali pada website publik sesuai data yang tersedia.
+
+## 10. Kebutuhan Non-Fungsional
+
+Selain menyediakan fitur utama, sistem juga memperhatikan beberapa kebutuhan non-fungsional.
+
+1. Keamanan: Akses dashboard dibatasi untuk administrator melalui proses autentikasi dan proteksi akses.
+2. Kemudahan penggunaan: Antarmuka dirancang agar mudah dipahami oleh pengunjung maupun administrator.
+3. Responsivitas: Tampilan website diharapkan dapat menyesuaikan ukuran layar perangkat.
+4. Konsistensi: Informasi dan identitas visual sistem dijaga agar tetap seragam.
+5. Pemeliharaan: Struktur aplikasi dan dokumentasi disusun agar memudahkan proses pengembangan serta pemeliharaan sistem.
+
+## 11. Tahapan Pengembangan
+
+Pengembangan SATUASA dilakukan melalui beberapa tahapan utama:
+
+1. Planning dan Desain: Identifikasi kebutuhan, penyusunan PRD, user stories, backlog, dan rancangan antarmuka.
+2. Foundation: Persiapan repository, struktur aplikasi, database, environment, dan autentikasi administrator.
+3. Website Publik: Pengembangan halaman beranda, tentang, kegiatan, anggota, detail profil, dan kontak.
+4. Admin Core: Pengembangan dashboard serta fitur pengelolaan anggota dan kegiatan.
+5. Pengelolaan Konten: Pengembangan fitur pengelolaan profil organisasi, visi dan misi, sejarah, struktur pengurus, serta kontak.
+6. Testing dan Integrasi: Pengujian fungsi, integrasi frontend-backend-database, dan perbaikan kesalahan.
+7. Deployment dan Review: Persiapan konfigurasi produksi, dokumentasi instalasi, demonstrasi, dan evaluasi sistem.
+
+## 12. Dokumentasi Teknis
+
+Dokumentasi teknis SATUASA disusun menggunakan Docusaurus untuk membantu menjelaskan proses perancangan, implementasi, dan pengelolaan sistem.
+
+Dokumentasi ini dibagi menjadi beberapa bagian:
+
+* UI/UX: Dokumentasi rancangan antarmuka dan pengalaman pengguna.
+* Frontend: Dokumentasi struktur aplikasi dan implementasi antarmuka React.
+* Backend: Dokumentasi API, logika bisnis, autentikasi, dan pengolahan data.
+* Database: Dokumentasi struktur database dan pengelolaan data PostgreSQL.
+* Testing: Dokumentasi pengujian sistem dan hasil pengujian.
+* DevOps: Dokumentasi repository, version control, workflow pengembangan, dan proses deployment.
+
+Dokumentasi ini diharapkan dapat menjadi referensi bagi tim pengembang dalam memahami struktur, teknologi, dan proses pengembangan SATUASA.

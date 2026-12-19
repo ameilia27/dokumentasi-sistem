@@ -1,7 +1,7 @@
 ---
 id: dokumentasi-devops
 title: Dokumentasi DevOps SATUASA
-sidebar_label: DevOps
+sidebar_label: Dokumentasi DevOps
 sidebar_position: 6
 ---
 

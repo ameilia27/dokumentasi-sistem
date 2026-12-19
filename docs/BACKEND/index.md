@@ -1,7 +1,7 @@
 ---
 id: dokumentasi-backend
 title: Dokumentasi Backend SATUASA
-sidebar_label: Backend API
+sidebar_label: Dokumentasi Backend
 sidebar_position: 2
 ---
 

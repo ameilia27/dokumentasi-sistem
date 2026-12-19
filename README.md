@@ -1,43 +1,75 @@
-# Website
+Dokumentasi Sistem Informasi Data Organisasi Mahasiswa (SATUASA)
 
-This website is built using [Docusaurus](https://docusaurus.io/), a modern static website generator.
+Repository ini berisi dokumentasi teknis pengembangan Sistem Informasi Data Organisasi Mahasiswa (SATUASA), yaitu sistem berbasis web yang dikembangkan untuk mendukung pengelolaan informasi dan data organisasi mahasiswa secara terstruktur dan terpusat.
 
-## Installation
+Dokumentasi ini dibuat menggunakan Docusaurus sebagai pusat informasi mengenai perancangan, implementasi, pengelolaan database, pengujian, dan pengembangan sistem.
 
-```bash
+Daftar Dokumentasi
+
+Dokumentasi SATUASA mencakup beberapa bagian berikut:
+
+1. Pengenalan Sistem – Gambaran umum, tujuan, ruang lingkup, dan fitur sistem.
+2. UI/UX – Dokumentasi perancangan antarmuka dan pengalaman pengguna.
+3. Frontend – Dokumentasi implementasi antarmuka menggunakan React.
+4. Backend – Dokumentasi API dan logika pemrosesan sistem menggunakan Express.js.
+5. Database – Dokumentasi struktur dan pengelolaan database PostgreSQL.
+6. Testing – Dokumentasi proses dan hasil pengujian sistem.
+7. DevOps – Dokumentasi pengelolaan repository, branching, Git workflow, dan dokumentasi teknis.
+
+Teknologi yang Digunakan
+
+* Docusaurus
+* React.js
+* Node.js
+* Express.js
+* PostgreSQL
+* Git dan GitHub
+* Visual Studio Code
+
+Menjalankan Dokumentasi Secara Lokal
+
+Pastikan Node.js sudah terinstal, kemudian jalankan perintah berikut:
+
 npm install
-```
+npm start
 
-**Note**: feel free to use the package manager of your choice.
+Dokumentasi dapat diakses melalui:
 
-## Local Development
+http://localhost:3000
 
-```bash
-npm run start
-```
+Membuat Production Build
 
-This command starts a local development server and opens up a browser window. Most changes are reflected live without having to restart the server.
+Untuk membuat versi production, jalankan:
 
-## Build
-
-```bash
 npm run build
-```
 
-This command generates static content into the `build` directory and can be served using any static contents hosting service.
+Untuk menjalankan hasil build secara lokal:
 
-## Deployment
+npm run serve
 
-Using SSH:
+Struktur Repository
 
-```bash
-USE_SSH=true npm run deploy
-```
+dokumentasi-sistem/
+├── docs/
+│   ├── UI-UX/
+│   ├── FRONTEND/
+│   ├── BACKEND/
+│   ├── DATABASE/
+│   ├── TESTING/
+│   ├── DEVOPS/
+│   └── intro.md
+├── static/
+│   └── img/
+├── src/
+├── docusaurus.config.js
+├── sidebars.js
+├── package.json
+└── README.md
 
-Not using SSH:
+Tujuan Dokumentasi
 
-```bash
-GIT_USER=<Your GitHub username> npm run deploy
-```
+Dokumentasi ini disusun sebagai panduan teknis bagi tim pengembang dalam memahami struktur, teknologi, proses pengembangan, dan pengelolaan Sistem Informasi Data Organisasi Mahasiswa (SATUASA).
 
-If you are using GitHub Pages for hosting, this command is a convenient way to build the website and push to the `gh-pages` branch.
+⸻
+
+SATUASA – Sistem Informasi Data Organisasi Mahasiswa

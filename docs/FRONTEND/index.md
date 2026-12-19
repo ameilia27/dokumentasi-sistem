@@ -7,11 +7,11 @@ Halaman ini berisi dokumentasi proses pengembangan frontend pada Sistem Informas
 
 Frontend merupakan bagian sistem yang berinteraksi langsung dengan pengguna melalui tampilan antarmuka.
 
-1. Pendahuluan
+## 1. Pendahuluan
 
 Dokumentasi ini menjelaskan proses pengembangan frontend, mulai dari persiapan teknologi, struktur project, implementasi halaman, hingga integrasi dengan backend.
 
-2. Teknologi yang Digunakan
+## 2. Teknologi yang Digunakan
 
 Bagian ini menjelaskan teknologi dan tools yang digunakan dalam pengembangan frontend.
 
@@ -101,6 +101,6 @@ Berikut bukti kode komponen React yang digunakan.
 
 ![Tampilan Responsif](/img/FRONTEND/18buktitampilanresponsif.png)
 
-7. Penanggung Jawab
+## 7. Penanggung Jawab
 
 Bagian ini dikelola oleh anggota tim yang bertanggung jawab pada bidang Frontend.

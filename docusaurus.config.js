@@ -4,7 +4,7 @@ import {themes as prismThemes} from 'prism-react-renderer';
 /** @type {import('@docusaurus/types').Config} */
 const config = {
   title: 'Sistem Informasi Data Organisasi Mahasiswa',
-  tagline: 'Dokumentasi Teknis Pengembangan Sistem',
+  tagline: 'Dokumentasi Teknis Pengembangan Sistem SATUASA',
   favicon: 'img/favicon.ico',
 
   future: {
@@ -49,7 +49,7 @@ const config = {
     },
 
     navbar: {
-      title: 'Dokumentasi SIMO',
+      title: 'Dokumentasi SATUASA',
       logo: {
         alt: 'Logo Dokumentasi',
         src: 'img/logo.svg',
@@ -91,19 +91,19 @@ const config = {
           items: [
             {
               label: 'UI/UX',
-              to: '/docs/ui-ux',
+              to: '/docs/category/uiux',
             },
             {
               label: 'Frontend',
-              to: '/docs/frontend',
+              to: '/docs/category/frontend',
             },
             {
               label: 'Backend',
-              to: '/docs/backend',
+              to: '/docs/category/backend',
             },
             {
               label: 'Database',
-              to: '/docs/database',
+              to: '/docs/category/database',
             },
           ],
         },
@@ -112,11 +112,11 @@ const config = {
           items: [
             {
               label: 'Testing',
-              to: '/docs/testing',
+              to: '/docs/category/testing',
             },
             {
               label: 'DevOps',
-              to: '/docs/devops',
+              to: '/docs/category/devops',
             },
             {
               label: 'GitHub',

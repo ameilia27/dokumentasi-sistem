@@ -1,23 +1,40 @@
 /**
- * CSS files with the .module.css suffix will be treated as CSS modules
- * and scoped locally.
+ * CSS halaman beranda Dokumentasi SATUASA
  */
 
 .heroBanner {
-  padding: 4rem 0;
+  padding: 5rem 2rem;
   text-align: center;
   position: relative;
   overflow: hidden;
-}
+  min-height: 400px;
 
-@media screen and (max-width: 996px) {
-  .heroBanner {
-    padding: 2rem;
-  }
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .buttons {
   display: flex;
   align-items: center;
   justify-content: center;
+  margin-top: 1.5rem;
+}
+
+@media screen and (max-width: 996px) {
+  .heroBanner {
+    padding: 4rem 1.5rem;
+    min-height: 350px;
+  }
+}
+
+@media screen and (max-width: 576px) {
+  .heroBanner {
+    padding: 3rem 1rem;
+    min-height: 320px;
+  }
+
+  .buttons {
+    margin-top: 1.2rem;
+  }
 }

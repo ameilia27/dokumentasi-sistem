@@ -3,7 +3,7 @@ const sidebars = {
     'intro',
     {
       type: 'category',
-      label: 'Dokumentasi Teknis',
+      label: 'Bagian Dokumentasi',
       items: [
         {
           type: 'category',

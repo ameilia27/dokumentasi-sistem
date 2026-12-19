@@ -1,7 +1,7 @@
 ---
 id: dokumentasi-ui-ux
 title: Dokumentasi UI/UX SATUASA
-sidebar_label: UI/UX
+sidebar_label: Dokumentasi UI/UX
 sidebar_position: 1
 ---
 

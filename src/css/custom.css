@@ -1,30 +1,266 @@
 /**
- * Any CSS included here will be global. The classic template
- * bundles Infima by default. Infima is a CSS framework designed to
- * work well for content-centric websites.
+ * CUSTOM THEME DOKUMENTASI SATUASA
+ * Tema biru mengikuti tampilan sistem SATUASA.
  */
 
-/* You can override the default Infima variables here. */
+/* ==============================
+   LIGHT MODE
+   ============================== */
+
 :root {
-  --ifm-color-primary: #2e8555;
-  --ifm-color-primary-dark: #29784c;
-  --ifm-color-primary-darker: #277148;
-  --ifm-color-primary-darkest: #205d3b;
-  --ifm-color-primary-light: #33925d;
-  --ifm-color-primary-lighter: #359962;
-  --ifm-color-primary-lightest: #3cad6e;
+  --ifm-color-primary: #3855a5;
+  --ifm-color-primary-dark: #304a91;
+  --ifm-color-primary-darker: #29417f;
+  --ifm-color-primary-darkest: #203366;
+  --ifm-color-primary-light: #4c68b5;
+  --ifm-color-primary-lighter: #6380c8;
+  --ifm-color-primary-lightest: #8ca5dc;
+
+  --ifm-background-color: #ffffff;
+  --ifm-font-color-base: #263653;
+  --ifm-heading-color: #172b65;
+
+  --ifm-link-color: #1686b5;
+  --ifm-link-hover-color: #125f91;
+
   --ifm-code-font-size: 95%;
-  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+  --docusaurus-highlighted-code-line-bg: rgba(56, 85, 165, 0.1);
 }
 
-/* For readability concerns, you should choose a lighter palette in dark mode. */
+/* ==============================
+   NAVBAR
+   ============================== */
+
+.navbar {
+  background-color: #ffffff;
+  box-shadow: 0 2px 8px rgba(23, 43, 101, 0.08);
+}
+
+.navbar__title,
+.navbar__link {
+  color: #172b65;
+  font-weight: 600;
+}
+
+.navbar__link:hover,
+.navbar__link--active {
+  color: #3855a5;
+}
+
+/* ==============================
+   BERANDA / HERO
+   ============================== */
+
+.hero--primary {
+  background:
+    linear-gradient(
+      rgba(23, 43, 101, 0.50),
+      rgba(23, 43, 101, 0.50)
+    ),
+    url('/img/HERO.jpeg');
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  color: #ffffff;
+  position: relative;
+}
+
+.hero__title,
+.hero__subtitle {
+  color: #ffffff;
+}
+
+/* ==============================
+   TOMBOL
+   ============================== */
+
+.button--secondary {
+  background-color: #ffffff;
+  color: #172b65;
+  border-color: #ffffff;
+  font-weight: 700;
+}
+
+.button--secondary:hover {
+  background-color: #eaf4fc;
+  color: #172b65;
+}
+
+/* ==============================
+   SIDEBAR DOKUMENTASI
+   ============================== */
+
+.theme-doc-sidebar-container {
+  background-color: #f3f7fc;
+}
+
+.menu__link {
+  color: #263b70;
+}
+
+.menu__link:hover {
+  background-color: #e1ebf9;
+  color: #172b65;
+}
+
+.menu__link--active:not(.menu__link--sublist) {
+  background-color: #dce8fa;
+  color: #254b9b;
+  font-weight: 700;
+}
+
+/* ==============================
+   JUDUL DOKUMENTASI
+   ============================== */
+
+.markdown h1,
+.markdown h2,
+.markdown h3 {
+  color: #172b65;
+}
+
+/* ==============================
+   KARTU BERANDA
+   ============================== */
+
+.card {
+  border: 1px solid #e0e9f5;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(23, 43, 101, 0.06);
+}
+
+.card:hover {
+  border-color: #3855a5;
+}
+
+/* ==============================
+   FOOTER
+   ============================== */
+
+.footer {
+  background-color: #172b65;
+  color: #ffffff;
+}
+
+.footer__title,
+.footer__link-item,
+.footer__copyright {
+  color: #ffffff;
+}
+
+.footer__link-item:hover {
+  color: #a9c9f5;
+}
+
+/* ==============================
+   DARK MODE
+   ============================== */
+
 [data-theme='dark'] {
-  --ifm-color-primary: #25c2a0;
-  --ifm-color-primary-dark: #21af90;
-  --ifm-color-primary-darker: #1fa588;
-  --ifm-color-primary-darkest: #1a8870;
-  --ifm-color-primary-light: #29d5b0;
-  --ifm-color-primary-lighter: #32d8b4;
-  --ifm-color-primary-lightest: #4fddbf;
-  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+  --ifm-color-primary: #a9c2ff;
+  --ifm-color-primary-dark: #91adf0;
+  --ifm-color-primary-darker: #7f9fe8;
+  --ifm-color-primary-darkest: #6688d5;
+  --ifm-color-primary-light: #bdd0ff;
+  --ifm-color-primary-lighter: #d0ddff;
+  --ifm-color-primary-lightest: #e2eaff;
+
+  --ifm-background-color: #111b35;
+  --ifm-background-surface-color: #1b2a4b;
+
+  --ifm-font-color-base: #e8efff;
+  --ifm-heading-color: #ffffff;
+
+  --ifm-link-color: #a9d8ff;
+  --ifm-link-hover-color: #d0eaff;
+
+  --docusaurus-highlighted-code-line-bg: rgba(140, 165, 220, 0.15);
+}
+
+/* NAVBAR */
+[data-theme='dark'] .navbar {
+  background-color: #172b50;
+}
+
+[data-theme='dark'] .navbar__title,
+[data-theme='dark'] .navbar__link {
+  color: #ffffff;
+}
+
+/* SIDEBAR */
+[data-theme='dark'] .theme-doc-sidebar-container {
+  background-color: #17233e;
+}
+
+[data-theme='dark'] .menu__link {
+  color: #dce7ff;
+}
+
+[data-theme='dark'] .menu__link:hover {
+  background-color: #263b63;
+  color: #ffffff;
+}
+
+[data-theme='dark'] .menu__link--active {
+  background-color: #304b7c;
+  color: #ffffff;
+}
+
+/* JUDUL DAN ISI DOKUMENTASI */
+[data-theme='dark'] .markdown {
+  color: #e8efff;
+}
+
+[data-theme='dark'] .markdown h1,
+[data-theme='dark'] .markdown h2,
+[data-theme='dark'] .markdown h3,
+[data-theme='dark'] .markdown h4 {
+  color: #ffffff;
+}
+
+/* BREADCRUMB */
+[data-theme='dark'] .breadcrumbs__link {
+  color: #dce7ff;
+}
+
+/* HERO BERANDA */
+[data-theme='dark'] .hero--primary {
+  background:
+    linear-gradient(
+      rgba(16, 29, 64, 0.55),
+      rgba(16, 29, 64, 0.55)
+    ),
+    url('/img/HERO.jpeg');
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #ffffff;
+}
+
+/* KARTU */
+[data-theme='dark'] .card {
+  background-color: #1b2a4b;
+  border-color: #34476c;
+  color: #e8efff;
+}
+
+/* FOOTER */
+[data-theme='dark'] .footer {
+  background-color: #0d1730;
+  color: #ffffff;
+}
+
+[data-theme='dark'] .footer__title,
+[data-theme='dark'] .footer__link-item,
+[data-theme='dark'] .footer__copyright {
+  color: #ffffff;
+}
+
+/* Membuat paragraf dokumentasi rata kanan-kiri */
+.markdown p {
+  text-align: justify;
+  text-justify: inter-word;
 }
