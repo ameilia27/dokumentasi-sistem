@@ -11,11 +11,12 @@ const config = {
     v4: true,
   },
 
-  url: 'https://localhost:3000',
-  baseUrl: '/',
+  url: 'https://ameilia27.githb.io',
+  baseUrl: '/dokumentasi-sistem/',
 
   organizationName: 'ameilia27',
   projectName: 'dokumentasi-sistem',
+  deploymentBranch: 'gh-pages',
 
   onBrokenLinks: 'throw',
 
