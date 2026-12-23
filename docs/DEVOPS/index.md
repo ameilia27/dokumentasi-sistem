@@ -130,6 +130,122 @@ git push origin main
 
 ## 9. Hasil Implementasi DevOps
 
-Hasil implementasi DevOps pada proyek SATUASA meliputi pengelolaan repository GitHub, penerapan branching strategy, konfigurasi perlindungan branch utama, serta pengembangan dokumentasi teknis menggunakan Docusaurus.
+Implementasi DevOps pada pengembangan Sistem Informasi Data Organisasi Mahasiswa (SATUASA) dilakukan untuk mendukung pengelolaan repository, konfigurasi lingkungan pengembangan, proses build, otomatisasi deployment dokumentasi, serta pemeriksaan sistem. Aplikasi SATUASA dijalankan secara lokal sesuai kesepakatan tim, sedangkan dokumentasi teknis dipublikasikan menggunakan GitHub Pages.
 
-Seluruh proses tersebut mendukung pengelolaan proyek agar lebih terstruktur dan memudahkan kolaborasi antaranggota tim.
+# 9.1 Environment Configuration
+
+Environment Configuration merupakan proses menyiapkan lingkungan pengembangan agar aplikasi dan dokumentasi dapat dikelola serta dijalankan dengan baik.
+
+Lingkungan pengembangan yang digunakan meliputi:
+
+* Visual Studio Code sebagai code editor.
+* Node.js sebagai runtime JavaScript.
+* npm sebagai package manager.
+* React dan Vite untuk pengembangan frontend.
+* Node.js dan Express.js untuk backend.
+* PostgreSQL sebagai sistem manajemen basis data.
+* Git dan GitHub untuk version control dan pengelolaan repository.
+* Docusaurus untuk dokumentasi teknis.
+
+Instalasi dependency dilakukan menggunakan perintah npm install pada masing-masing project.
+
+Bukti implementasi:
+
+![NODE]( /img/DEVOPS/node-v.png)
+
+![STRUKTUR BACKEND]( /img/DEVOPS/folder-backend.png)
+![STRUKTUR FRONTEND]( /img/DEVOPS/folder-frontend.png)
+
+![ISI PACKAGE.JSON BACKEND]( /img/DEVOPS/EK-backend.png)
+![ISI PACKAGE.JSON FRONTEND]( /img/DEVOPS/EK-frontend.png)
+
+# 9.2 Build Process
+
+Build Process merupakan tahapan untuk mengubah dokumentasi Docusaurus menjadi kumpulan file statis yang siap dipublikasikan melalui GitHub Pages.
+
+Proses build dilakukan melalui terminal Visual Studio Code menggunakan perintah:
+
+npm run build
+
+Setelah proses build selesai, Docusaurus menghasilkan folder build yang berisi file statis website dokumentasi.
+
+Untuk memeriksa hasil build secara lokal, digunakan perintah:
+
+npm run serve
+
+Proses build berhasil ditandai dengan munculnya pesan:
+
+[SUCCESS] Generated static files in "build".
+
+Bukti implementasi:
+
+![Proses npm run build]( /img/DEVOPS/build2.png)
+![Proses npm run serve]( /img/DEVOPS/build1.png)
+
+# 9.3 CI/CD Pipeline
+
+CI/CD Pipeline diterapkan pada repository dokumentasi SATUASA menggunakan GitHub Actions. Otomatisasi ini digunakan untuk menjalankan proses build dan deployment dokumentasi setiap kali terdapat perubahan yang dikirimkan ke branch main.
+
+Alur CI/CD yang diterapkan meliputi:
+
+1. Pengembang melakukan perubahan pada file dokumentasi.
+2. Perubahan disimpan dan dikirimkan ke repository GitHub melalui proses commit dan push.
+3. GitHub Actions menjalankan workflow secara otomatis.
+4. Docusaurus melakukan proses build.
+5. Hasil build diunggah sebagai artifact GitHub Pages.
+6. Website dokumentasi dipublikasikan melalui GitHub Pages.
+
+Dengan penerapan CI/CD, pembaruan dokumentasi dapat dipublikasikan secara otomatis tanpa melakukan deployment secara manual.
+
+Bukti implementasi:
+
+![Deploy-docs.yml]( /img/DEVOPS/CICD.png)
+![Status Workflow]( /img/DEVOPS/deploy.png)
+
+# 9.4 Health Check
+
+Health Check merupakan proses pemeriksaan untuk memastikan layanan yang digunakan dalam sistem dapat berjalan dan saling terhubung dengan baik.
+
+Pemeriksaan pada aplikasi SATUASA dilakukan pada beberapa komponen, yaitu:
+
+* Backend: memastikan server backend dapat dijalankan dan memberikan respons terhadap permintaan API.
+* Database: memastikan backend dapat terhubung dengan database PostgreSQL.
+* Dokumentasi: memastikan website dokumentasi dapat diakses melalui browser.
+
+Pemeriksaan koneksi database dilakukan dengan melihat respons koneksi pada terminal backend. Sementara itu, pemeriksaan API dilakukan melalui endpoint health check apabila endpoint tersebut tersedia dan dapat diakses.
+
+Bukti implementasi:
+
+![Endpoint Health Check]( /img/DEVOPS/health%20check-B.png)
+
+# 9.5 Deployment Verification
+
+Deployment Verification merupakan tahap pemeriksaan untuk memastikan proses deployment dokumentasi telah berhasil dan website dapat diakses oleh pengguna.
+
+Dokumentasi SATUASA dipublikasikan menggunakan GitHub Pages melalui alamat:
+
+https://ameilia27.github.io/dokumentasi-sistem/
+
+Verifikasi dilakukan dengan beberapa langkah:
+
+1. Memastikan workflow GitHub Actions berhasil dijalankan.
+2. Memastikan proses build dan deployment memperoleh status berhasil.
+3. Membuka alamat website dokumentasi melalui browser.
+4. Memastikan halaman dokumentasi dapat ditampilkan dengan baik.
+5. Memastikan gambar dan tautan pada dokumentasi dapat diakses.
+
+Aplikasi SATUASA sendiri tetap dijalankan secara lokal sesuai kesepakatan tim dan tidak dipublikasikan sebagai aplikasi produksi.
+
+Bukti implementasi:
+
+Website Docusaurus dipublikasikan
+![Website Docusaurus]( /img/DEVOPS/docu1.png)
+![Website Docusaurus]( /img/DEVOPS/docu2.png)
+![Website Docusaurus]( /img/DEVOPS/docu3.png)
+![Website Docusaurus]( /img/DEVOPS/docu4.png)
+
+Halaman GitHub Pages
+![Halaman Github Pages]( /img/DEVOPS/github-pages.png)
+
+Workflow Deployment
+![Workflow Deployment]( /img/DEVOPS/deploy.png)
