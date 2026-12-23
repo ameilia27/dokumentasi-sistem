@@ -37,7 +37,9 @@ Repository yang digunakan dalam pengembangan sistem meliputi:
 
 Repository dokumentasi digunakan untuk menyimpan dokumentasi teknis dari setiap bagian pengembangan sistem.
 
-![Repository Dokumentasi](/img/DEVOPS/REPOSITORY-TEAM.png)
+![Repository Dokumentasi](/img/DEVOPS/repository1.png)
+
+![Repository Dokumentasi](/img/DEVOPS/repository2.png)
 
 ## 4. Branching Strategy
 
@@ -80,7 +82,7 @@ Dokumentasi mencakup beberapa bagian, yaitu:
 
 Struktur dokumentasi disusun menggunakan folder pada direktori `docs` dan dikelola melalui konfigurasi sidebar Docusaurus.
 
-![Struktur Dokumentasi]( /img/DEVOPS/STRUKTUR-DOCUSAURUS.png)
+![Struktur Dokumentasi]( /img/DEVOPS/struktur.png)
 
 ## 7. Local Development
 
@@ -91,6 +93,7 @@ Perintah yang digunakan:
 ```bash
 npm.cmd start
 ```
+![Tampilan npm.cmd start]( /img/DEVOPS/npmcmd.png)
 
 Perintah tersebut menjalankan server pengembangan Docusaurus sehingga dokumentasi dapat diakses melalui browser pada alamat:
 
@@ -98,7 +101,7 @@ Perintah tersebut menjalankan server pengembangan Docusaurus sehingga dokumentas
 http://localhost:3000
 ```
 
-{/* Masukkan screenshot hasil desain di sini */}
+![Tampilan LOCALHOST:3000]( /img/DEVOPS/LOCALHOST3000.png)
 
 ## 8. Git Workflow
 
@@ -122,7 +125,8 @@ git pull --rebase origin main
 git push origin main
 ```
 
-{/* Masukkan screenshot hasil desain di sini */}
+![Git Status]( /img/DEVOPS/git-status.png)
+![Git Commit]( /img/DEVOPS/git-commit.png)
 
 ## 9. Hasil Implementasi DevOps
 
