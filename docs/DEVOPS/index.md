@@ -132,7 +132,7 @@ git push origin main
 
 Implementasi DevOps pada pengembangan Sistem Informasi Data Organisasi Mahasiswa (SATUASA) dilakukan untuk mendukung pengelolaan repository, konfigurasi lingkungan pengembangan, proses build, otomatisasi deployment dokumentasi, serta pemeriksaan sistem. Aplikasi SATUASA dijalankan secara lokal sesuai kesepakatan tim, sedangkan dokumentasi teknis dipublikasikan menggunakan GitHub Pages.
 
-# 9.1 Environment Configuration
+### 9.1 Environment Configuration
 
 Environment Configuration merupakan proses menyiapkan lingkungan pengembangan agar aplikasi dan dokumentasi dapat dikelola serta dijalankan dengan baik.
 
@@ -159,7 +159,7 @@ Bukti implementasi:
 ![ISI PACKAGE.JSON BACKEND]( /img/DEVOPS/EK-backend.png)
 ![ISI PACKAGE.JSON FRONTEND]( /img/DEVOPS/EK-frontend.png)
 
-# 9.2 Build Process
+### 9.2 Build Process
 
 Build Process merupakan tahapan untuk mengubah dokumentasi Docusaurus menjadi kumpulan file statis yang siap dipublikasikan melalui GitHub Pages.
 
@@ -177,12 +177,12 @@ Proses build berhasil ditandai dengan munculnya pesan:
 
 [SUCCESS] Generated static files in "build".
 
-Bukti implementasi:
+#### Bukti implementasi:
 
 ![Proses npm run build]( /img/DEVOPS/build2.png)
 ![Proses npm run serve]( /img/DEVOPS/build1.png)
 
-# 9.3 CI/CD Pipeline
+### 9.3 CI/CD Pipeline
 
 CI/CD Pipeline diterapkan pada repository dokumentasi SATUASA menggunakan GitHub Actions. Otomatisasi ini digunakan untuk menjalankan proses build dan deployment dokumentasi setiap kali terdapat perubahan yang dikirimkan ke branch main.
 
@@ -197,12 +197,12 @@ Alur CI/CD yang diterapkan meliputi:
 
 Dengan penerapan CI/CD, pembaruan dokumentasi dapat dipublikasikan secara otomatis tanpa melakukan deployment secara manual.
 
-Bukti implementasi:
+#### Bukti implementasi:
 
 ![Deploy-docs.yml]( /img/DEVOPS/CICD.png)
 ![Status Workflow]( /img/DEVOPS/deploy.png)
 
-# 9.4 Health Check
+### 9.4 Health Check
 
 Health Check merupakan proses pemeriksaan untuk memastikan layanan yang digunakan dalam sistem dapat berjalan dan saling terhubung dengan baik.
 
@@ -214,11 +214,11 @@ Pemeriksaan pada aplikasi SATUASA dilakukan pada beberapa komponen, yaitu:
 
 Pemeriksaan koneksi database dilakukan dengan melihat respons koneksi pada terminal backend. Sementara itu, pemeriksaan API dilakukan melalui endpoint health check apabila endpoint tersebut tersedia dan dapat diakses.
 
-Bukti implementasi:
+#### Bukti implementasi:
 
 ![Endpoint Health Check]( /img/DEVOPS/health%20check-B.png)
 
-# 9.5 Deployment Verification
+### 9.5 Deployment Verification
 
 Deployment Verification merupakan tahap pemeriksaan untuk memastikan proses deployment dokumentasi telah berhasil dan website dapat diakses oleh pengguna.
 
@@ -236,16 +236,16 @@ Verifikasi dilakukan dengan beberapa langkah:
 
 Aplikasi SATUASA sendiri tetap dijalankan secara lokal sesuai kesepakatan tim dan tidak dipublikasikan sebagai aplikasi produksi.
 
-Bukti implementasi:
+### Bukti implementasi:
 
-Website Docusaurus dipublikasikan
+#### Website Docusaurus dipublikasikan
 ![Website Docusaurus]( /img/DEVOPS/docu1.png)
 ![Website Docusaurus]( /img/DEVOPS/docu2.png)
 ![Website Docusaurus]( /img/DEVOPS/docu3.png)
 ![Website Docusaurus]( /img/DEVOPS/docu4.png)
 
-Halaman GitHub Pages
+#### Halaman GitHub Pages
 ![Halaman Github Pages]( /img/DEVOPS/github-pages.png)
 
-Workflow Deployment
+#### Workflow Deployment
 ![Workflow Deployment]( /img/DEVOPS/deploy.png)
