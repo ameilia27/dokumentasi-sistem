@@ -89,7 +89,7 @@ Detail Profil Anggota
 ![Detail Profil Anggota](/img/TESTING/Detail-Profil-Anggota.png)
 
 Edit Profil Admin
-![Edit Profil Admin](/img/TESTING/Edit-Profil-Admin.png)
+![Edit Profil Admin](/img/TESTING/Edit-Profil-admin.png)
 
 Edit Password
 ![Edit Password](/img/TESTING/Edit-Password.png)
